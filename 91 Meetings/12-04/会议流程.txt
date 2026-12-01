@@ -1,0 +1,9 @@
+1. 挑战杯项目背景介绍与讨论"E:\Soma_coForge\90 Overall Schedule\背景.pptx"
+2. 感知组研究思路介绍与讨论"E:\Soma_coForge\02 Perception workspace\视觉.pptx"
+3. 控制组研究思路介绍与讨论"E:\Soma_coForge\03 Control workspace\控制.pptx"
+4. 规划组-LEADFrame介绍与讨论"E:\Soma_coForge\01 Planning workspace\LEADFrame.pptx"
+5. Github团队组建与功能介绍 https://github.com/chen-bh-hue/Soma_coForge.git
+6. 工作空间介绍与讨论"E:\Soma_coForge"
+6.1. 甘特图表格模板介绍"E:\Soma_coForge\90 Overall Schedule\Schedule.xlsx"
+6.2. 资源分享空间介绍"E:\Soma_coForge\94 Resource Sharing\useful_websites.md"
+7. 后续工作约定与讨论
