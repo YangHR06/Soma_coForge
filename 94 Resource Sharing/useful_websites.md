@@ -7,3 +7,5 @@
 Transformer：Encoder-Decoder、Attention初步 https://blog.csdn.net/Vessel_Liu/article/details/143090157
 
 Attention专讲 https://blog.csdn.net/weixin_43334693/article/details/130189238?spm=1001.2014.3001.5502
+
+【从零设计并训练一个神经网络，你就能真正理解它了-哔哩哔哩】 https://b23.tv/a3eWfjc
