@@ -1,0 +1,70 @@
+[11/25 12:27:21.839751][debug][37004][Context.cpp:30] Context creating, work_dir=E:\jetArm_ctl\OrbbecSDK_v1.10.37\Example\bin
+[11/25 12:27:21.839762][debug][37004][Context.cpp:49] Config file version=1.1
+[11/25 12:27:21.839794][debug][37004][FrameBufferManager.cpp:23] Max global frame buffer size updated! size=2048.000MB
+[11/25 12:27:21.839805][info][37004][Context.cpp:68] Context created with config: E:\jetArm_ctl\OrbbecSDK_v1.10.37\Example\bin\OrbbecSDKConfig_v1.0.xml
+[11/25 12:27:21.839806][info][37004][Context.cpp:73] Work directory=E:\jetArm_ctl\OrbbecSDK_v1.10.37\Example\bin, SDK version=v1.10.37-20260707-3f75820b8
+[11/25 12:27:21.839811][debug][37004][DeviceManager.cpp:30] DeviceManager init ...
+[11/25 12:27:21.839811][info][37004][MfPal.cpp:105] createObPal: create WinPal!
+[11/25 12:27:21.839812][debug][37004][MfPal.cpp:110] WmfPal init ...
+[11/25 12:27:21.856189][debug][37004][MfPal.cpp:117] WmfPal created!
+[11/25 12:27:21.856200][debug][37004][DeviceManager.cpp:34] Enable USB Device Enumerator ...
+[11/25 12:27:21.875640][debug][37004][EnumeratorLibusb.cpp:324] queryDevicesInfo done!
+[11/25 12:27:21.875651][warning][37004][MfPal.cpp:265] Found a usb port without interface url! drop it!(device url=\\?\USB#VID_2BC5&PID_0403#7&1FD1A27&0&2#{A5DCBF10-6530-11D2-901F-00C04FB951ED} interface index=0)
+[11/25 12:27:21.875660][debug][37004][UsbDeviceEnumerator.cpp:163] Current usb device port list:
+[11/25 12:27:21.875670][debug][37004][UsbDeviceEnumerator.cpp:166]  - \\?\USB#VID_2BC5&PID_0501&MI_00#8&2CA71ADC&0&0000#{E5323777-F976-4F5B-9B55-B94699C46E44}\GLOBAL | Astra Pro HD Camera
+[11/25 12:27:21.875673][debug][37004][UsbDeviceEnumerator.cpp:166]  - \\?\USB#VID_2BC5&PID_0501&MI_00#7&6027674&0&0000#{E5323777-F976-4F5B-9B55-B94699C46E44}\GLOBAL | Astra Pro HD Camera
+[11/25 12:27:21.876067][debug][37004][MfPal.cpp:219] Create WinEventDeviceWatcher!
+[11/25 12:27:21.876193][debug][37004][UsbDeviceEnumerator.cpp:78] No matched usb device found!
+[11/25 12:27:21.876208][info][37004][DeviceManager.cpp:15] Current found device(s): (0)
+[11/25 12:27:21.876209][debug][37004][DeviceManager.cpp:52] DeviceManager construct done!
+[11/25 12:27:21.876232][debug][37004][Context.cpp:81] Context destroying ...
+[11/25 12:27:21.876233][debug][37004][DeviceManager.cpp:56] DeviceManager destroy ...
+[11/25 12:27:21.876233][debug][37004][DeviceManager.cpp:64] DeviceManager Destructors done
+[11/25 12:27:21.877900][debug][37004][MfPal.cpp:128] WmfPal destroyed!
+[11/25 12:40:36.613418][debug][17348][Context.cpp:30] Context creating, work_dir=E:\jetArm_ctl\OrbbecSDK_v1.10.37\Example\bin
+[11/25 12:40:36.613426][debug][17348][Context.cpp:49] Config file version=1.1
+[11/25 12:40:36.613442][debug][17348][FrameBufferManager.cpp:23] Max global frame buffer size updated! size=2048.000MB
+[11/25 12:40:36.613449][info][17348][Context.cpp:68] Context created with config: E:\jetArm_ctl\OrbbecSDK_v1.10.37\Example\bin\OrbbecSDKConfig_v1.0.xml
+[11/25 12:40:36.613450][info][17348][Context.cpp:73] Work directory=E:\jetArm_ctl\OrbbecSDK_v1.10.37\Example\bin, SDK version=v1.10.37-20260707-3f75820b8
+[11/25 12:40:36.613454][debug][17348][DeviceManager.cpp:30] DeviceManager init ...
+[11/25 12:40:36.613454][info][17348][MfPal.cpp:105] createObPal: create WinPal!
+[11/25 12:40:36.613455][debug][17348][MfPal.cpp:110] WmfPal init ...
+[11/25 12:40:36.630831][debug][17348][MfPal.cpp:117] WmfPal created!
+[11/25 12:40:36.630836][debug][17348][DeviceManager.cpp:34] Enable USB Device Enumerator ...
+[11/25 12:40:36.649879][debug][17348][EnumeratorLibusb.cpp:324] queryDevicesInfo done!
+[11/25 12:40:36.649890][warning][17348][MfPal.cpp:265] Found a usb port without interface url! drop it!(device url=\\?\USB#VID_2BC5&PID_0403#7&1FD1A27&0&2#{A5DCBF10-6530-11D2-901F-00C04FB951ED} interface index=0)
+[11/25 12:40:36.649895][debug][17348][UsbDeviceEnumerator.cpp:163] Current usb device port list:
+[11/25 12:40:36.649902][debug][17348][UsbDeviceEnumerator.cpp:166]  - \\?\USB#VID_2BC5&PID_0501&MI_00#8&2CA71ADC&0&0000#{E5323777-F976-4F5B-9B55-B94699C46E44}\GLOBAL | Astra Pro HD Camera
+[11/25 12:40:36.649903][debug][17348][UsbDeviceEnumerator.cpp:166]  - \\?\USB#VID_2BC5&PID_0501&MI_00#7&6027674&0&0000#{E5323777-F976-4F5B-9B55-B94699C46E44}\GLOBAL | Astra Pro HD Camera
+[11/25 12:40:36.650269][debug][17348][MfPal.cpp:219] Create WinEventDeviceWatcher!
+[11/25 12:40:36.650452][debug][17348][UsbDeviceEnumerator.cpp:78] No matched usb device found!
+[11/25 12:40:36.650469][info][17348][DeviceManager.cpp:15] Current found device(s): (0)
+[11/25 12:40:36.650469][debug][17348][DeviceManager.cpp:52] DeviceManager construct done!
+[11/25 12:40:36.650540][debug][17348][Context.cpp:81] Context destroying ...
+[11/25 12:40:36.650540][debug][17348][DeviceManager.cpp:56] DeviceManager destroy ...
+[11/25 12:40:36.650541][debug][17348][DeviceManager.cpp:64] DeviceManager Destructors done
+[11/25 12:40:36.653063][debug][17348][MfPal.cpp:128] WmfPal destroyed!
+[11/25 12:56:45.377426][debug][27288][Context.cpp:30] Context creating, work_dir=E:\jetArm_ctl\OrbbecSDK_v1.10.37\Example\bin
+[11/25 12:56:45.377433][debug][27288][Context.cpp:49] Config file version=1.1
+[11/25 12:56:45.377449][debug][27288][FrameBufferManager.cpp:23] Max global frame buffer size updated! size=2048.000MB
+[11/25 12:56:45.377455][info][27288][Context.cpp:68] Context created with config: E:\jetArm_ctl\OrbbecSDK_v1.10.37\Example\bin\OrbbecSDKConfig_v1.0.xml
+[11/25 12:56:45.377456][info][27288][Context.cpp:73] Work directory=E:\jetArm_ctl\OrbbecSDK_v1.10.37\Example\bin, SDK version=v1.10.37-20260707-3f75820b8
+[11/25 12:56:45.377460][debug][27288][DeviceManager.cpp:30] DeviceManager init ...
+[11/25 12:56:45.377460][info][27288][MfPal.cpp:105] createObPal: create WinPal!
+[11/25 12:56:45.377461][debug][27288][MfPal.cpp:110] WmfPal init ...
+[11/25 12:56:45.393423][debug][27288][MfPal.cpp:117] WmfPal created!
+[11/25 12:56:45.393430][debug][27288][DeviceManager.cpp:34] Enable USB Device Enumerator ...
+[11/25 12:56:45.412568][debug][27288][EnumeratorLibusb.cpp:324] queryDevicesInfo done!
+[11/25 12:56:45.412578][warning][27288][MfPal.cpp:265] Found a usb port without interface url! drop it!(device url=\\?\USB#VID_2BC5&PID_0403#7&1FD1A27&0&2#{A5DCBF10-6530-11D2-901F-00C04FB951ED} interface index=0)
+[11/25 12:56:45.412586][debug][27288][UsbDeviceEnumerator.cpp:163] Current usb device port list:
+[11/25 12:56:45.412593][debug][27288][UsbDeviceEnumerator.cpp:166]  - \\?\USB#VID_2BC5&PID_0501&MI_00#8&2CA71ADC&0&0000#{E5323777-F976-4F5B-9B55-B94699C46E44}\GLOBAL | Astra Pro HD Camera
+[11/25 12:56:45.412595][debug][27288][UsbDeviceEnumerator.cpp:166]  - \\?\USB#VID_2BC5&PID_0501&MI_00#7&6027674&0&0000#{E5323777-F976-4F5B-9B55-B94699C46E44}\GLOBAL | Astra Pro HD Camera
+[11/25 12:56:45.412870][debug][27288][MfPal.cpp:219] Create WinEventDeviceWatcher!
+[11/25 12:56:45.412957][debug][27288][UsbDeviceEnumerator.cpp:78] No matched usb device found!
+[11/25 12:56:45.412970][info][27288][DeviceManager.cpp:15] Current found device(s): (0)
+[11/25 12:56:45.412971][debug][27288][DeviceManager.cpp:52] DeviceManager construct done!
+[11/25 12:56:45.412992][debug][27288][Context.cpp:81] Context destroying ...
+[11/25 12:56:45.412993][debug][27288][DeviceManager.cpp:56] DeviceManager destroy ...
+[11/25 12:56:45.412993][debug][27288][DeviceManager.cpp:64] DeviceManager Destructors done
+[11/25 12:56:45.414496][debug][27288][MfPal.cpp:128] WmfPal destroyed!
+[11/25 12:56:45.414638][info][27288][Context.cpp:84] Context destroyed

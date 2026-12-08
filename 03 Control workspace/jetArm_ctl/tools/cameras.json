@@ -1,0 +1,15 @@
+{
+  "note": "按设备名定位相机，避免 Windows 索引漂移。occurrence 是同名设备里的第几个（从 0 开始）。index_hint 只用于提示，实际以名字匹配为准。",
+  "roles": {
+    "side": {
+      "name": "Astra Pro HD Camera",
+      "occurrence": 0,
+      "index_hint": 0
+    },
+    "top": {
+      "name": "Astra Pro HD Camera",
+      "occurrence": 1,
+      "index_hint": 3
+    }
+  }
+}
