@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>机械臂模型</title>
+  <style>
+    :root {
+      --bg: #dfe6ee;
+      --panel: #f6f8fb;
+      --ink: #1b2836;
+      --muted: #5c6b7a;
+      --line: #d3dde6;
+      --accent: #1f4e79;
+      --left: #d35400;
+      --right: #1e8449;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; margin: 0; }
+    body {
+      font-family: "Microsoft YaHei", "Segoe UI", sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+    }
+    #app { display: flex; height: 100%; min-height: 0; }
+    #stage { position: relative; flex: 1; min-width: 0; }
+    #stage canvas { display: block; width: 100%; height: 100%; }
+    #hint {
+      position: absolute;
+      left: 14px;
+      bottom: 12px;
+      color: #3d4d5e;
+      font-size: 12px;
+      background: rgba(246, 248, 251, 0.88);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 6px 8px;
+      pointer-events: none;
+    }
+    aside {
+      width: 348px;
+      flex: none;
+      overflow: auto;
+      background: var(--panel);
+      border-left: 1px solid var(--line);
+      padding: 16px 16px 24px;
+    }
+    h1 { margin: 0; font-size: 18px; font-weight: 650; }
+    .sub { margin: 4px 0 14px; color: var(--muted); font-size: 12px; line-height: 1.45; }
+    h2 { margin: 16px 0 8px; font-size: 13px; font-weight: 650; }
+    .row { display: grid; grid-template-columns: 28px 1fr 64px; gap: 8px; align-items: center; margin-bottom: 6px; }
+    .row label { font-size: 12px; color: var(--muted); }
+    input[type="range"] { width: 100%; accent-color: var(--accent); }
+    input[type="number"], select {
+      width: 100%;
+      border: 1px solid var(--line);
+      background: white;
+      border-radius: 4px;
+      padding: 4px 6px;
+      font: 12px Consolas, "Cascadia Mono", monospace;
+      color: var(--ink);
+    }
+    .readout {
+      display: grid;
+      grid-template-columns: 72px 1fr;
+      gap: 4px 8px;
+      font: 12px Consolas, "Cascadia Mono", monospace;
+    }
+    .readout span { color: var(--muted); font-family: "Microsoft YaHei", sans-serif; }
+    .actions { display: flex; gap: 8px; margin-top: 8px; }
+    button {
+      flex: 1;
+      border: 1px solid #b7c6d4;
+      background: white;
+      color: var(--ink);
+      border-radius: 5px;
+      padding: 6px 8px;
+      font: 12px "Microsoft YaHei", sans-serif;
+      cursor: pointer;
+    }
+    button:hover { border-color: var(--accent); color: var(--accent); }
+    .target { display: grid; grid-template-columns: 16px 1fr; gap: 6px; align-items: center; margin-bottom: 6px; }
+    .error { margin-top: 6px; font-size: 13px; }
+    .error b { font-family: Consolas, "Cascadia Mono", monospace; }
+    pre {
+      margin: 0;
+      white-space: pre-wrap;
+      background: #eef3f7;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 8px;
+      font: 11.5px Consolas, "Cascadia Mono", monospace;
+      line-height: 1.45;
+      color: #243140;
+    }
+    #status { margin-top: 12px; font-size: 12px; color: var(--right); }
+    #status.bad { color: #a93226; }
+    @media (max-width: 860px) {
+      #app { flex-direction: column; }
+      aside { width: auto; border-left: 0; border-top: 1px solid var(--line); max-height: 46vh; }
+      #stage { min-height: 54vh; }
+    }
+  </style>
+</head>
+<body>
+  <div id="app">
+    <main id="stage">
+      <div id="hint">左键旋转 · 滚轮缩放 · 右键或 Shift 平移</div>
+    </main>
+    <aside id="panel"></aside>
+  </div>
+  <script src="vendor/three.min.js"></script>
+  <script src="arm_kinematics.js"></script>
+  <script src="arm_viewer.js"></script>
+</body>
+</html>
